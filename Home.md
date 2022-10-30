@@ -2,7 +2,7 @@ Use story:
 
 ## Analyseren
 We begonnen met de briefing, hier leerde ik over onze opdrachtgever en hoorde ik de verschillende user stories. Toen ik mijn userstory had gekozen begon ik met het schrijven van de debriefing. Hierna begon ik met schetsen waarbij ik heb gelet op de styleguide die onze opdrachtgever ons had toegewezen.
-##Schetsen 
+## Schetsen 
 <br>
 Als eerst heb ik 8 lofi schetsen gemaakt, hierbij lag de focus op hiërarchie 
 ![Lofi schetsen](https://user-images.githubusercontent.com/112856001/193227166-20a70c56-30d6-4e2e-97b9-ec84fd6b1e35.jpeg)
@@ -14,5 +14,13 @@ daarna heb ik een hifi schets gemaakt voor zowel desktop als mobile. Hierbij wer
 (Waar ik rekening mee moest houden)
 ![WhatsApp Image 2022-10-26 at 12 18 07 PM](https://user-images.githubusercontent.com/112856001/198001536-2cd9174d-9a3d-48a8-8f04-30b3036fc174.jpeg)
 <br>
-##Bouwen
-Het was even wennen om vanuit een leeg html bestand een website te maken
+## Bouwen
+Het was even wennen om vanuit een leeg html bestand een website te maken, maar uiteindelijk verliep het vrij soepel. Achteraf was het misschien handiger geweest als ik mobile first was begonnen, in plaats van desktop first. Maar ik heb het alsnog voor elkaar gekregen om de mobile versie werkend te krijgen. Ik begon met de vakjes in de header, en daarna de grid. Dit was de basis van de website. Daarna begon ik met details, zoals de iconen in de header, afbeeldingen in de grid en hover effecten zoals een color transition op de dropdown menu's.
+<br>
+Hier de code in css voor de color transition
+![Color transition](https://user-images.githubusercontent.com/112856001/198898419-16ffc1d7-98fd-4c77-bc7f-9302de7b4132.png)
+<br>
+## Testen
+Tijdens deze fase heb ik mijn code gevalideerd, en ik was erg blij om te zien dat ik geen errors had deze keer. Hier was ik redelijk trots op vooral omdat ik deze website vanuit een leeg html bestand moest opbouwen. Het
+<br>
+##Integreren

@@ -23,5 +23,5 @@ Hier de code in css voor de color transition
 ## Testen
 Tijdens deze fase heb ik mijn code gevalideerd, en ik was erg blij om te zien dat ik geen errors had deze keer. Hier was ik redelijk trots op vooral omdat ik deze website vanuit een leeg html bestand moest opbouwen. Het enige wat wel fout was was dat de mobile versie niet helemaal goed werkte, de afbeeldingen verplaatste op een rare manier. Dit heb ik wel gemakkelijk diezelfde dag opgelost.
 <br>
-##Integreren
+## Integreren
 De site is online gezet met github pages.

@@ -21,6 +21,7 @@ Hier de code in css voor de color transition
 ![Color transition](https://user-images.githubusercontent.com/112856001/198898419-16ffc1d7-98fd-4c77-bc7f-9302de7b4132.png)
 <br>
 ## Testen
-Tijdens deze fase heb ik mijn code gevalideerd, en ik was erg blij om te zien dat ik geen errors had deze keer. Hier was ik redelijk trots op vooral omdat ik deze website vanuit een leeg html bestand moest opbouwen. Het
+Tijdens deze fase heb ik mijn code gevalideerd, en ik was erg blij om te zien dat ik geen errors had deze keer. Hier was ik redelijk trots op vooral omdat ik deze website vanuit een leeg html bestand moest opbouwen. Het enige wat wel fout was was dat de mobile versie niet helemaal goed werkte, de afbeeldingen verplaatste op een rare manier. Dit heb ik wel gemakkelijk diezelfde dag opgelost.
 <br>
 ##Integreren
+De site is online gezet met github pages.

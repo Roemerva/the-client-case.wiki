@@ -1,4 +1,4 @@
-User story: Als student wil ik een prettig te navigeren overzicht met alle werkvormen zodat ik een werkvorm kan vinden die bij mijn les past.
+[https://github.com/Roemerva/the-client-case/wiki/Debriefing](https://github.com/Roemerva/the-client-case/wiki/Debriefing)User story: Als student wil ik een prettig te navigeren overzicht met alle werkvormen zodat ik een werkvorm kan vinden die bij mijn les past.
 
 
 # Analyseren

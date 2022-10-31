@@ -3,7 +3,7 @@ User story: Als student wil ik een prettig te navigeren overzicht met alle werkv
 
 # Analyseren
 <br>
-We begonnen met de briefing, hier leerde ik over onze opdrachtgever en hoorde ik de verschillende user stories. Toen ik mijn user story had gekozen begon ik met het schrijven van de debriefing (Die is hier te vinden: [https://github.com/Roemerva/the-client-case/wiki/Debriefing](https://github.com/Roemerva/the-client-case/wiki/Debriefing)). Hierna begon ik met schetsen waarbij ik heb gelet op de styleguide die onze opdrachtgever ons had toegewezen.
+We begonnen met de briefing, hier leerde ik over onze opdrachtgever en hoorde ik de verschillende user stories. Toen ik mijn user story had gekozen begon ik met het schrijven van de debriefing (Die is hier te vinden: [https://github.com/Roemerva/the-client-case/wiki/Debriefing](https://github.com/Roemerva/the-client-case/wiki/Debriefing) ). Hierna begon ik met schetsen waarbij ik heb gelet op de styleguide die onze opdrachtgever ons had toegewezen.
 
 # Schetsen 
 <br>

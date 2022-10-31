@@ -1,4 +1,4 @@
-Use story: 
+User story: 
 
 ## Analyseren
 We begonnen met de briefing, hier leerde ik over onze opdrachtgever en hoorde ik de verschillende user stories. Toen ik mijn userstory had gekozen begon ik met het schrijven van de debriefing. Hierna begon ik met schetsen waarbij ik heb gelet op de styleguide die onze opdrachtgever ons had toegewezen.

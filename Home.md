@@ -1,7 +1,6 @@
 User story: Als student wil ik een prettig te navigeren overzicht met alle werkvormen
 zodat ik een werkvorm kan vinden die bij mijn les past.
 
-
 # Analyseren
 <br>
 We begonnen met de briefing, hier leerde ik over onze opdrachtgever en hoorde ik de verschillende user stories. Toen ik mijn
@@ -44,7 +43,8 @@ Het was even wennen om vanuit een leeg html bestand een website te maken, maar u
 Hier de code in css voor de color transition
 <br>
 
-![Color transition](https://user-images.githubusercontent.com/112856001/198898419-16ffc1d7-98fd-4c77-bc7f-9302de7b4132.png)
+![Color transition](https://user-images.githubusercontent.com/112856001/199539079-52c74107-0626-48c2-9c5e-f94aabfaaab9.png)
+
 <br>
 
 # Testen
